@@ -1,0 +1,5 @@
+  File "/home/halit/set_slam_ws/install/lidar_pkg/lib/python3.12/site-packages/lidar_pkg/get_lidar.py", line 2
+    """
+    ^^^
+SyntaxError: (unicode error) 'utf-8' codec can't decode byte 0xe7 in position 25: invalid continuation byte
+

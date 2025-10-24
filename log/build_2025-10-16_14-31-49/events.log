@@ -1,0 +1,101 @@
+[0.000000] (-) TimerEvent: {}
+[0.001528] (lidar_pkg) JobQueued: {'identifier': 'lidar_pkg', 'dependencies': OrderedDict()}
+[0.002536] (lidar_pkg) JobStarted: {'identifier': 'lidar_pkg'}
+[0.099275] (-) TimerEvent: {}
+[0.199902] (-) TimerEvent: {}
+[0.300513] (-) TimerEvent: {}
+[0.401060] (-) TimerEvent: {}
+[0.501586] (-) TimerEvent: {}
+[0.602090] (-) TimerEvent: {}
+[0.702591] (-) TimerEvent: {}
+[0.803104] (-) TimerEvent: {}
+[0.903653] (-) TimerEvent: {}
+[1.004286] (-) TimerEvent: {}
+[1.105140] (-) TimerEvent: {}
+[1.205750] (-) TimerEvent: {}
+[1.306313] (-) TimerEvent: {}
+[1.406876] (-) TimerEvent: {}
+[1.507384] (-) TimerEvent: {}
+[1.607929] (-) TimerEvent: {}
+[1.708418] (-) TimerEvent: {}
+[1.808976] (-) TimerEvent: {}
+[1.909564] (-) TimerEvent: {}
+[2.010089] (-) TimerEvent: {}
+[2.110663] (-) TimerEvent: {}
+[2.211256] (-) TimerEvent: {}
+[2.311930] (-) TimerEvent: {}
+[2.412581] (-) TimerEvent: {}
+[2.513168] (-) TimerEvent: {}
+[2.613797] (-) TimerEvent: {}
+[2.714372] (-) TimerEvent: {}
+[2.814984] (-) TimerEvent: {}
+[2.915647] (-) TimerEvent: {}
+[3.027586] (-) TimerEvent: {}
+[3.128197] (-) TimerEvent: {}
+[3.228745] (-) TimerEvent: {}
+[3.329254] (-) TimerEvent: {}
+[3.429849] (-) TimerEvent: {}
+[3.530396] (-) TimerEvent: {}
+[3.630951] (-) TimerEvent: {}
+[3.731447] (-) TimerEvent: {}
+[3.831987] (-) TimerEvent: {}
+[3.932553] (-) TimerEvent: {}
+[4.033068] (-) TimerEvent: {}
+[4.133575] (-) TimerEvent: {}
+[4.234086] (-) TimerEvent: {}
+[4.334691] (-) TimerEvent: {}
+[4.435340] (-) TimerEvent: {}
+[4.536107] (-) TimerEvent: {}
+[4.637147] (-) TimerEvent: {}
+[4.681804] (lidar_pkg) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/lidar_pkg', 'build', '--build-base', '/home/halit/set_slam_ws/build/lidar_pkg/build', 'install', '--record', '/home/halit/set_slam_ws/build/lidar_pkg/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/halit/set_slam_ws/src/lidar_pkg', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'halit', 'SSH_CLIENT': '192.168.1.158 24914 22', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/sdformat_vendor/share/gz', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/halit', 'OLDPWD': '/home/halit', 'SSH_TTY': '/dev/pts/0', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'COLCON_PREFIX_PATH': '/home/halit/set_slam_ws/install:/home/halit/lidar_ws/install:/home/halit/ros2_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'halit', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm', 'XDG_SESSION_ID': '2', 'PATH': '/home/halit/.local/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': 'localhost:10.0', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/home/halit/set_slam_ws/install/lidar_pkg:/home/halit/lidar_ws/install/sllidar_ros2:/home/halit/ros2_ws/install/my_slam_pkg:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/halit/set_slam_ws/build/lidar_pkg', 'SSH_CONNECTION': '192.168.1.158 24914 192.168.1.163 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/halit/set_slam_ws/build/lidar_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/halit/set_slam_ws/install/lidar_pkg/lib/python3.12/site-packages:/home/halit/set_slam_ws/install/lidar_pkg/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/halit/lidar_ws/install/sllidar_ros2:/home/halit/ros2_ws/install/my_slam_pkg:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}, 'shell': False}
+[4.737320] (-) TimerEvent: {}
+[4.837963] (-) TimerEvent: {}
+[4.938593] (-) TimerEvent: {}
+[5.039139] (-) TimerEvent: {}
+[5.139741] (-) TimerEvent: {}
+[5.240283] (-) TimerEvent: {}
+[5.340887] (-) TimerEvent: {}
+[5.441393] (-) TimerEvent: {}
+[5.541943] (-) TimerEvent: {}
+[5.642447] (-) TimerEvent: {}
+[5.742989] (-) TimerEvent: {}
+[5.843510] (-) TimerEvent: {}
+[5.887005] (lidar_pkg) StdoutLine: {'line': b'running egg_info\n'}
+[5.943666] (-) TimerEvent: {}
+[5.985337] (lidar_pkg) StdoutLine: {'line': b'writing ../../build/lidar_pkg/lidar_pkg.egg-info/PKG-INFO\n'}
+[5.987352] (lidar_pkg) StdoutLine: {'line': b'writing dependency_links to ../../build/lidar_pkg/lidar_pkg.egg-info/dependency_links.txt\n'}
+[5.989939] (lidar_pkg) StdoutLine: {'line': b'writing entry points to ../../build/lidar_pkg/lidar_pkg.egg-info/entry_points.txt\n'}
+[5.990885] (lidar_pkg) StdoutLine: {'line': b'writing requirements to ../../build/lidar_pkg/lidar_pkg.egg-info/requires.txt\n'}
+[5.991839] (lidar_pkg) StdoutLine: {'line': b'writing top-level names to ../../build/lidar_pkg/lidar_pkg.egg-info/top_level.txt\n'}
+[6.043796] (-) TimerEvent: {}
+[6.144285] (-) TimerEvent: {}
+[6.179447] (lidar_pkg) StdoutLine: {'line': b"reading manifest file '../../build/lidar_pkg/lidar_pkg.egg-info/SOURCES.txt'\n"}
+[6.183743] (lidar_pkg) StdoutLine: {'line': b"writing manifest file '../../build/lidar_pkg/lidar_pkg.egg-info/SOURCES.txt'\n"}
+[6.184368] (lidar_pkg) StdoutLine: {'line': b'running build\n'}
+[6.184914] (lidar_pkg) StdoutLine: {'line': b'running build_py\n'}
+[6.187518] (lidar_pkg) StdoutLine: {'line': b'copying lidar_pkg/get_lidar.py -> /home/halit/set_slam_ws/build/lidar_pkg/build/lib/lidar_pkg\n'}
+[6.188904] (lidar_pkg) StdoutLine: {'line': b'running install\n'}
+[6.213376] (lidar_pkg) StdoutLine: {'line': b'running install_lib\n'}
+[6.244419] (-) TimerEvent: {}
+[6.305715] (lidar_pkg) StdoutLine: {'line': b'copying /home/halit/set_slam_ws/build/lidar_pkg/build/lib/lidar_pkg/get_lidar.py -> /home/halit/set_slam_ws/install/lidar_pkg/lib/python3.12/site-packages/lidar_pkg\n'}
+[6.309076] (lidar_pkg) StdoutLine: {'line': b'byte-compiling /home/halit/set_slam_ws/install/lidar_pkg/lib/python3.12/site-packages/lidar_pkg/get_lidar.py to get_lidar.cpython-312.pyc\n'}
+[6.313276] (lidar_pkg) StdoutLine: {'line': b'running install_data\n'}
+[6.315606] (lidar_pkg) StdoutLine: {'line': b'running install_egg_info\n'}
+[6.344550] (-) TimerEvent: {}
+[6.412053] (lidar_pkg) StdoutLine: {'line': b"removing '/home/halit/set_slam_ws/install/lidar_pkg/lib/python3.12/site-packages/lidar_pkg-0.0.0-py3.12.egg-info' (and everything under it)\n"}
+[6.413807] (lidar_pkg) StdoutLine: {'line': b'Copying ../../build/lidar_pkg/lidar_pkg.egg-info to /home/halit/set_slam_ws/install/lidar_pkg/lib/python3.12/site-packages/lidar_pkg-0.0.0-py3.12.egg-info\n'}
+[6.419910] (lidar_pkg) StdoutLine: {'line': b'running install_scripts\n'}
+[6.444695] (-) TimerEvent: {}
+[6.545230] (-) TimerEvent: {}
+[6.645814] (-) TimerEvent: {}
+[6.746342] (-) TimerEvent: {}
+[6.846950] (-) TimerEvent: {}
+[6.947521] (-) TimerEvent: {}
+[7.048054] (-) TimerEvent: {}
+[7.102803] (lidar_pkg) StdoutLine: {'line': b'Installing get_lidar script to /home/halit/set_slam_ws/install/lidar_pkg/lib/lidar_pkg\n'}
+[7.105043] (lidar_pkg) StdoutLine: {'line': b"writing list of installed files to '/home/halit/set_slam_ws/build/lidar_pkg/install.log'\n"}
+[7.148306] (-) TimerEvent: {}
+[7.243674] (lidar_pkg) CommandEnded: {'returncode': 0}
+[7.248443] (-) TimerEvent: {}
+[7.313350] (lidar_pkg) JobEnded: {'identifier': 'lidar_pkg', 'rc': 0}
+[7.316642] (-) EventReactorShutdown: {}
