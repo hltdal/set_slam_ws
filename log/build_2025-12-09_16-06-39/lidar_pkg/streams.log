@@ -1,0 +1,21 @@
+[4.605s] Invoking command in '/home/halit/set_slam_ws/src/lidar_pkg': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/halit/set_slam_ws/build/lidar_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/halit/set_slam_ws/install/lidar_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/lidar_pkg build --build-base /home/halit/set_slam_ws/build/lidar_pkg/build install --record /home/halit/set_slam_ws/build/lidar_pkg/install.log --single-version-externally-managed install_data
+[5.825s] running egg_info
+[5.924s] writing ../../build/lidar_pkg/lidar_pkg.egg-info/PKG-INFO
+[5.926s] writing dependency_links to ../../build/lidar_pkg/lidar_pkg.egg-info/dependency_links.txt
+[5.928s] writing entry points to ../../build/lidar_pkg/lidar_pkg.egg-info/entry_points.txt
+[5.929s] writing requirements to ../../build/lidar_pkg/lidar_pkg.egg-info/requires.txt
+[5.930s] writing top-level names to ../../build/lidar_pkg/lidar_pkg.egg-info/top_level.txt
+[6.116s] reading manifest file '../../build/lidar_pkg/lidar_pkg.egg-info/SOURCES.txt'
+[6.121s] writing manifest file '../../build/lidar_pkg/lidar_pkg.egg-info/SOURCES.txt'
+[6.121s] running build
+[6.122s] running build_py
+[6.125s] running install
+[6.150s] running install_lib
+[6.243s] running install_data
+[6.243s] running install_egg_info
+[6.338s] removing '/home/halit/set_slam_ws/install/lidar_pkg/lib/python3.12/site-packages/lidar_pkg-0.0.0-py3.12.egg-info' (and everything under it)
+[6.339s] Copying ../../build/lidar_pkg/lidar_pkg.egg-info to /home/halit/set_slam_ws/install/lidar_pkg/lib/python3.12/site-packages/lidar_pkg-0.0.0-py3.12.egg-info
+[6.346s] running install_scripts
+[7.026s] Installing get_lidar script to /home/halit/set_slam_ws/install/lidar_pkg/lib/lidar_pkg
+[7.028s] writing list of installed files to '/home/halit/set_slam_ws/build/lidar_pkg/install.log'
+[7.168s] Invoked command in '/home/halit/set_slam_ws/src/lidar_pkg' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/halit/set_slam_ws/build/lidar_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/halit/set_slam_ws/install/lidar_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/lidar_pkg build --build-base /home/halit/set_slam_ws/build/lidar_pkg/build install --record /home/halit/set_slam_ws/build/lidar_pkg/install.log --single-version-externally-managed install_data

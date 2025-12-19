@@ -1,8 +1,8 @@
-#eğer motorları ilk seferde döndüremezsen bu kodu çalıştırın motorları döndürün ardından get_rpm ile ikisini bir çalıştırırsın
-#id yi 0 ve 1 yaparak 2 kere çalıştır. 2 motor da tune olsun 
+# If you cannot make the motors rotate the first time, run this code to rotate the motors.
+# Afterwards, you can run both of them together using get_rpm.
+# Run this twice by setting the ID to 0 and then to 1. Ensure both motors are tuned.
 
-
-from smd.red import *  # Import the SMD Red motor control library
+from smd.red import * # Import the SMD Red motor control library
 from serial.tools.list_ports import comports  # Import serial communication tools
 from platform import system  # Import system information module
 import math
@@ -44,12 +44,11 @@ def USB_Port():
 # Get the detected USB port
 port = USB_Port()
 
-
 # Initialize the motor controller using the detected port
 m = Master(port)
 
 # Define motor ID
-ID = 0
+ID = 3
 
 # Attach the motor to the master controller
 m.attach(Red(ID))
